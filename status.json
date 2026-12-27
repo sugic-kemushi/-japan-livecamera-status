@@ -1,0 +1,645 @@
+{
+  "checked_at_utc": "2026-12-27T16:22:15.900777+00:00",
+  "results": [
+    {
+      "name": "名古屋駅（中京テレビ）",
+      "video_id": "pk0XeLGu1yM",
+      "state": "live"
+    },
+    {
+      "name": "名古屋駅（スターキャット）",
+      "video_id": "X304dz1zrfU",
+      "state": "live"
+    },
+    {
+      "name": "錦市場（京都市観光協会公式）",
+      "video_id": "qZ2ghbe3zc0",
+      "state": "live"
+    },
+    {
+      "name": "嵐山 竹林の小径（京都市観光協会公式）",
+      "video_id": "JLlY6Cg17cc",
+      "state": "live"
+    },
+    {
+      "name": "嵐山 渡月橋北詰（京都市観光協会公式）",
+      "video_id": "2WB7nCKjijg",
+      "state": "live"
+    },
+    {
+      "name": "伏見稲荷大社付近（京都市観光協会公式）",
+      "video_id": "evMpyQnPwxQ",
+      "state": "live"
+    },
+    {
+      "name": "北野天満宮付近（京都市観光協会公式）",
+      "video_id": "01nT87VRcQk",
+      "state": "live"
+    },
+    {
+      "name": "哲学の道（京都市観光協会公式）",
+      "video_id": "vR7q44PEhrM",
+      "state": "live"
+    },
+    {
+      "name": "京都駅バス乗り場（京都市観光協会公式）",
+      "video_id": "ABJKHT5ZrF4",
+      "state": "live"
+    },
+    {
+      "name": "ねねの道（京都市観光協会公式）",
+      "video_id": "niQh-vFZBs4",
+      "state": "live"
+    },
+    {
+      "name": "京都駅八条口タクシー乗り場（京都市観光協会公式）",
+      "video_id": "372yduHx8dQ",
+      "state": "live"
+    },
+    {
+      "name": "花見小路（京都市観光協会公式）",
+      "video_id": "J3xHBUgWRqc",
+      "state": "live"
+    },
+    {
+      "name": "大覚寺（京都市観光協会公式）",
+      "video_id": "ldO0Eqoomms",
+      "state": "live"
+    },
+    {
+      "name": "清凉寺（嵯峨釈迦堂）（京都市観光協会公式）",
+      "video_id": "4Za-6AXfu4w",
+      "state": "live"
+    },
+    {
+      "name": "嵯峨鳥居本（京都市観光協会公式）",
+      "video_id": "Qm4X_oY-9YM",
+      "state": "live"
+    },
+    {
+      "name": "近畿地方整備局 主要河川巡回ライブ配信",
+      "video_id": "696B4fw5nQI",
+      "state": "live"
+    },
+    {
+      "name": "近畿地方整備局 主要河川巡回ライブ配信",
+      "video_id": "696B4fw5nQI",
+      "state": "live"
+    },
+    {
+      "name": "琵琶湖の様子 4Kライブ（BANTV）",
+      "video_id": "zGhdCnB-IYY",
+      "state": "live"
+    },
+    {
+      "name": "大津港・琵琶湖花噴水（BANTV）",
+      "video_id": "oYVvQKqd_L4",
+      "state": "live"
+    },
+    {
+      "name": "琵琶湖湖畔・砂浜（BANTV）",
+      "video_id": "8q0ZSXe7jPs",
+      "state": "live"
+    },
+    {
+      "name": "草津駅周辺 鉄道ライブ",
+      "video_id": "pyFkh3a3AOs",
+      "state": "live"
+    },
+    {
+      "name": "JR札幌駅（STV公式）",
+      "video_id": "I1kJB1jdGo0",
+      "state": "live"
+    },
+    {
+      "name": "JR札幌駅（HBC）",
+      "video_id": "_k37pCChbbg",
+      "state": "not_live"
+    },
+    {
+      "name": "札幌市中央区（STV公式）",
+      "video_id": "z3OUPSoABJk",
+      "state": "live"
+    },
+    {
+      "name": "北海道各地の巡回ライブ（STV公式）",
+      "video_id": "k4M_fmPptxQ",
+      "state": "live"
+    },
+    {
+      "name": "小樽港マリーナ",
+      "video_id": "O4Lr6EdXZqY",
+      "state": "live"
+    },
+    {
+      "name": "函館山山頂（FMいるか・函館山ロープウェイ）",
+      "video_id": "s--MDmshT3I",
+      "state": "live"
+    },
+    {
+      "name": "旭川7条通13丁目",
+      "video_id": "oScPpt1PeGc",
+      "state": "not_live"
+    },
+    {
+      "name": "旭川 神居町共栄",
+      "video_id": "mgORygfeFAA",
+      "state": "not_live"
+    },
+    {
+      "name": "JR帯広駅（十勝毎日新聞）",
+      "video_id": "nvtohNsjbY4",
+      "state": "live"
+    },
+    {
+      "name": "釧路 幣舞橋周辺（北海道新聞）",
+      "video_id": "4bus7bosciE",
+      "state": "live"
+    },
+    {
+      "name": "釧路港（釧路夕焼け倶楽部）",
+      "video_id": "gYKRLNa45Kk",
+      "state": "not_live"
+    },
+    {
+      "name": "網走 オホーツク海・知床連山",
+      "video_id": "wNCC7DvtfCM",
+      "state": "not_live"
+    },
+    {
+      "name": "紋別 渚滑町 国道238号",
+      "video_id": "IrosKYcWCIU",
+      "state": "unavailable_or_private"
+    },
+    {
+      "name": "知床五湖（自然公園財団）",
+      "video_id": "ewkcE3Ly4-M",
+      "state": "not_live"
+    },
+    {
+      "name": "ニセコビュープラザ（観光協会）",
+      "video_id": "59lD9RWvoXc",
+      "state": "live"
+    },
+    {
+      "name": "ニセコ グラン・ヒラフ エースゴンドラ山麓",
+      "video_id": "LQ_Cv4aFuq8",
+      "state": "live"
+    },
+    {
+      "name": "ニセコ HANAZONO 308",
+      "video_id": "1ksmiy6EsDo",
+      "state": "live"
+    },
+    {
+      "name": "中テレ情報カメラ（郡山・福島・会津・小名浜）",
+      "video_id": "J4gl5Rgyquk",
+      "state": "live"
+    },
+    {
+      "name": "KFB情報カメラ（郡山・福島・相馬・小名浜）",
+      "video_id": "aGhE6D8hkus",
+      "state": "live"
+    },
+    {
+      "name": "福島空港 KFBライブ",
+      "video_id": "4POboTWLmVw",
+      "state": "not_live"
+    },
+    {
+      "name": "青森市柳町通り交差点 国道4号（ATV）",
+      "video_id": "XyqzzI_vSCo",
+      "state": "live"
+    },
+    {
+      "name": "七里ヶ浜・江の島ワイド YouTubeライブ",
+      "video_id": "n6qjbMm2dK8",
+      "state": "not_live"
+    },
+    {
+      "name": "お台場・レインボーブリッジ FNN",
+      "video_id": "kGG1CaeQ9oM",
+      "state": "live"
+    },
+    {
+      "name": "お台場ビーチ・フジテレビ 4K",
+      "video_id": "PN_lkPdGAjI",
+      "state": "live"
+    },
+    {
+      "name": "レインボーブリッジ 港区海岸",
+      "video_id": "eowmTzN8pOM",
+      "state": "not_live"
+    },
+    {
+      "name": "河口湖 富士山パノラマロープウェイ",
+      "video_id": "rW5aaFv8oxs",
+      "state": "live"
+    },
+    {
+      "name": "河口湖駅前",
+      "video_id": "ipbHUjTeUIw",
+      "state": "live"
+    },
+    {
+      "name": "松本城 本丸庭園",
+      "video_id": "2eQTZ6M2DfQ",
+      "state": "live"
+    },
+    {
+      "name": "松本城 黒門",
+      "video_id": "w1x2kIMp5OQ",
+      "state": "live"
+    },
+    {
+      "name": "松本城 お天気ライブ",
+      "video_id": "y6tu4qrA2iA",
+      "state": "unavailable_or_private"
+    },
+    {
+      "name": "松本市街・北アルプス（松本市公式）",
+      "video_id": "3pfpRzVgtoE",
+      "state": "live"
+    },
+    {
+      "name": "長野駅前ライブ",
+      "video_id": "-iP1ZMxG9Qs",
+      "state": "live"
+    },
+    {
+      "name": "NASPAスキーガーデン",
+      "video_id": "GTyeQlFvWME",
+      "state": "live"
+    },
+    {
+      "name": "雨晴海岸・立山連峰",
+      "video_id": "vOFQt1JWSgE",
+      "state": "live"
+    },
+    {
+      "name": "伏木港",
+      "video_id": "xVhDDY_jWjo",
+      "state": "live"
+    },
+    {
+      "name": "千里浜サンセット",
+      "video_id": "wd2riidtMm0",
+      "state": "live"
+    },
+    {
+      "name": "飛騨高山 中橋",
+      "video_id": "rRJo8uVlAGo",
+      "state": "live"
+    },
+    {
+      "name": "飛騨高山 陣屋前",
+      "video_id": "fbY0VRfHsS8",
+      "state": "live"
+    },
+    {
+      "name": "飛騨高山 宮川・鍛冶橋",
+      "video_id": "6ylQ8jADp-s",
+      "state": "live"
+    },
+    {
+      "name": "日本平から富士山・SBSライブ",
+      "video_id": "pPW9tqTL0BU",
+      "state": "live"
+    },
+    {
+      "name": "静岡朝日テレビ 県内4地点情報カメラ",
+      "video_id": "52hB_eOFukI",
+      "state": "live"
+    },
+    {
+      "name": "名古屋駅 鉄道・中京テレビ",
+      "video_id": "pk0XeLGu1yM",
+      "state": "live"
+    },
+    {
+      "name": "名古屋駅・スターキャット",
+      "video_id": "X304dz1zrfU",
+      "state": "live"
+    },
+    {
+      "name": "四日市 青葉町バス停",
+      "video_id": "D0bF5o2rk0k",
+      "state": "not_live"
+    },
+    {
+      "name": "鳥羽 石鏡港",
+      "video_id": "hcnW6E5jK-g",
+      "state": "live"
+    },
+    {
+      "name": "鳥羽 国崎漁港",
+      "video_id": "oR6eTyTAGvc",
+      "state": "live"
+    },
+    {
+      "name": "琵琶湖 大津4K",
+      "video_id": "zGhdCnB-IYY",
+      "state": "live"
+    },
+    {
+      "name": "道頓堀 戎橋・トンボリステーション",
+      "video_id": "SBZ2KTUSsSA",
+      "state": "live"
+    },
+    {
+      "name": "大阪市街・大阪城方面 4K",
+      "video_id": "5vssLYz9tXo",
+      "state": "live"
+    },
+    {
+      "name": "姫路城 4Kライブ",
+      "video_id": "ye0eGi_5O9Q",
+      "state": "live"
+    },
+    {
+      "name": "明石海峡大橋・須磨から",
+      "video_id": "SMzIhO95oXc",
+      "state": "live"
+    },
+    {
+      "name": "白浜・白良浜 MBS NEWS",
+      "video_id": "sfY87r6YQSc",
+      "state": "live"
+    },
+    {
+      "name": "白良浜 4K・共同通信",
+      "video_id": "1raX4KS2_sA",
+      "state": "live"
+    },
+    {
+      "name": "白浜町 ライブカメラ",
+      "video_id": "FpCMvb7CDyk",
+      "state": "not_live"
+    },
+    {
+      "name": "高野山 壇上伽藍",
+      "video_id": "XXVXVSLbjAk",
+      "state": "live"
+    },
+    {
+      "name": "鳥取砂丘 ライブ映像",
+      "video_id": "_EvfZr0EmjU",
+      "state": "live"
+    },
+    {
+      "name": "鳥取砂丘 広角ライブ",
+      "video_id": "u7Zib_9HbUU",
+      "state": "live"
+    },
+    {
+      "name": "宍道湖ライブ",
+      "video_id": "V6muNB5biYE",
+      "state": "live"
+    },
+    {
+      "name": "宍道湖大橋ライブ",
+      "video_id": "mspMbWuEbxk",
+      "state": "live"
+    },
+    {
+      "name": "倉敷 ライブ映像",
+      "video_id": "R71Aujep0hk",
+      "state": "unavailable_or_private"
+    },
+    {
+      "name": "広島駅 RCCライブ",
+      "video_id": "YnCXegVqpKA",
+      "state": "live"
+    },
+    {
+      "name": "広島駅 HOMEライブ",
+      "video_id": "g3P6ooY6igk",
+      "state": "live"
+    },
+    {
+      "name": "広島駅南口ライブ",
+      "video_id": "2-sN0A1nF9M",
+      "state": "live"
+    },
+    {
+      "name": "宮島ライブ",
+      "video_id": "ihLs7YihtSM",
+      "state": "live"
+    },
+    {
+      "name": "関門橋 tysライブ",
+      "video_id": "z6tIfP0qS94",
+      "state": "live"
+    },
+    {
+      "name": "徳島駅方面 個別配信",
+      "video_id": "YtD0jY2db7o",
+      "state": "not_live"
+    },
+    {
+      "name": "鳴門市三ツ石・芙蓉山下",
+      "video_id": "wrBkes-G-ro",
+      "state": "not_live"
+    },
+    {
+      "name": "瀬戸大橋 KBNライブ",
+      "video_id": "6h1wjt49tYk",
+      "state": "live"
+    },
+    {
+      "name": "道後温泉本館 正面カメラ",
+      "video_id": "4_k-COgxl5E",
+      "state": "live"
+    },
+    {
+      "name": "松山市本町 南海放送",
+      "video_id": "dR38IfNLULA",
+      "state": "live"
+    },
+    {
+      "name": "博多港 テレQライブ",
+      "video_id": "EkH8SihBx9E",
+      "state": "live"
+    },
+    {
+      "name": "天神北・博多港方面",
+      "video_id": "lpuU3IY0DWk",
+      "state": "live"
+    },
+    {
+      "name": "天神方面 ニューガイア",
+      "video_id": "rTZ0qkEI1GU",
+      "state": "unavailable_or_private"
+    },
+    {
+      "name": "佐賀駅前",
+      "video_id": "8OPHuOsqAR0",
+      "state": "not_live"
+    },
+    {
+      "name": "佐賀市大財",
+      "video_id": "CUrLqkkFKZg",
+      "state": "not_live"
+    },
+    {
+      "name": "長崎港 NCC",
+      "video_id": "oOGLOLR8VKw",
+      "state": "live"
+    },
+    {
+      "name": "佐世保港 NCC",
+      "video_id": "Y5OA9z2YiJ4",
+      "state": "live"
+    },
+    {
+      "name": "長崎市役所屋上",
+      "video_id": "ZoETGE0w5w8",
+      "state": "live"
+    },
+    {
+      "name": "鍋冠山から長崎港",
+      "video_id": "ECA5G89gogI",
+      "state": "live"
+    },
+    {
+      "name": "阿蘇中岳・草千里4K",
+      "video_id": "-DDn7lAxR-8",
+      "state": "live"
+    },
+    {
+      "name": "阿蘇火山博物館 RKK",
+      "video_id": "aVGYOlIzV0A",
+      "state": "live"
+    },
+    {
+      "name": "阿蘇・草千里 KAB",
+      "video_id": "jTa775fM-gY",
+      "state": "live"
+    },
+    {
+      "name": "阿蘇熊本空港 第一カメラ",
+      "video_id": "ZpLVlHq9ot8",
+      "state": "not_live"
+    },
+    {
+      "name": "大分市・別府湾 毎日新聞",
+      "video_id": "wLSjBfDKEy0",
+      "state": "live"
+    },
+    {
+      "name": "桜島 Green Guest House",
+      "video_id": "856XyDaC4fA",
+      "state": "not_live"
+    },
+    {
+      "name": "那覇 国際通り県庁北口",
+      "video_id": "Yq8WmXplhrU",
+      "state": "live"
+    },
+    {
+      "name": "那覇 国際通り安里三差路",
+      "video_id": "ZBBezhwzCzY",
+      "state": "live"
+    },
+    {
+      "name": "那覇新港・那覇空港方面",
+      "video_id": "3h-hlS-SGmE",
+      "state": "not_live"
+    },
+    {
+      "name": "石垣島 名蔵湾・フサキビーチ",
+      "video_id": "5ficIMJbW_0",
+      "state": "live"
+    },
+    {
+      "name": "屋久島 永田岳4Kライブ",
+      "video_id": "m7ZUIdlrTUU",
+      "state": "live"
+    },
+    {
+      "name": "屋久島 永田田んぼ・星空",
+      "video_id": "I_3ng0CYED8",
+      "state": "live"
+    },
+    {
+      "name": "口永良部島 KYTライブ",
+      "video_id": "Pdu3GRp8XOQ",
+      "state": "live"
+    },
+    {
+      "name": "奄美大島 奄美空港 KYT",
+      "video_id": "ZCTdrUlC0zE",
+      "state": "live"
+    },
+    {
+      "name": "竹島港 三島村公式",
+      "video_id": "kUBNUqNsjZs",
+      "state": "live"
+    },
+    {
+      "name": "硫黄島港 三島村公式",
+      "video_id": "50qGxicxSbs",
+      "state": "live"
+    },
+    {
+      "name": "黒島 大里港 三島村公式",
+      "video_id": "eCUe2HTirLU",
+      "state": "not_live"
+    },
+    {
+      "name": "黒島 片泊港 三島村公式",
+      "video_id": "42s8Occ2_zo",
+      "state": "not_live"
+    },
+    {
+      "name": "中之島 KTSライブ",
+      "video_id": "D49WqxaBnbk",
+      "state": "live"
+    },
+    {
+      "name": "石垣島 RBCライブ",
+      "video_id": "Pu_yjra492Q",
+      "state": "live"
+    },
+    {
+      "name": "久米島 比嘉",
+      "video_id": "4A0kvw3rUfQ",
+      "state": "not_live"
+    },
+    {
+      "name": "猪苗代スキー場 スカイエリア・猪苗代湖",
+      "video_id": "kgCBx0lcmRI",
+      "state": "live"
+    },
+    {
+      "name": "草津温泉街 9画面ライブ",
+      "video_id": "8oe9OQUtM90",
+      "state": "live"
+    },
+    {
+      "name": "国道292号 草津前口",
+      "video_id": "2p1BAqUt3xQ",
+      "state": "live"
+    },
+    {
+      "name": "瀬田川・野洲川 ライブ配信",
+      "video_id": "TRVTHDNMAnw",
+      "state": "live"
+    },
+    {
+      "name": "ATV青森テレビ 県内各地の情報カメラ巡回配信",
+      "video_id": "rlTJIjojl4w",
+      "state": "live"
+    },
+    {
+      "name": "八戸市城下 定点ライブカメラ",
+      "video_id": "FCiXnc_Th_M",
+      "state": "not_live"
+    },
+    {
+      "name": "八甲田山 定点ライブカメラ",
+      "video_id": "GPsPitBMWeM",
+      "state": "not_live"
+    }
+  ]
+}
