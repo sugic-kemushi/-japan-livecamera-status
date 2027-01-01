@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T03:59:25.981617+00:00",
+  "checked_at_utc": "2027-01-01T05:05:53.306335+00:00",
   "results": [
     {
       "name": "名古屋駅（中京テレビ）",
@@ -559,7 +559,7 @@
     {
       "name": "屋久島 永田田んぼ・星空",
       "video_id": "I_3ng0CYED8",
-      "state": "not_public"
+      "state": "unavailable_or_private"
     },
     {
       "name": "口永良部島 KYTライブ",
